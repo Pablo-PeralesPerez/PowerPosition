@@ -1,6 +1,7 @@
 using PowerPosition;
 using Axpo;
 using PowerPosition.Services;
+using PowerPosition.Config;
 
 var builder = Host.CreateApplicationBuilder(args);
 
@@ -10,6 +11,9 @@ builder.Services.AddSingleton<IPowerService, PowerService>();
 //Application Services
 builder.Services.AddSingleton<IPowerTradeService, PowerTradeService>();
 builder.Services.AddSingleton<IPowerPositionAggregator, PowerPositionAggregator>();
+
+builder.Services.AddSingleton<ICsvService, CsvService>();
+builder.Services.Configure<CsvSettings>(builder.Configuration.GetSection("CsvSettings"));
 
 
 builder.Services.AddHostedService<Worker>();
