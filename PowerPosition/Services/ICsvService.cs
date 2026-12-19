@@ -1,5 +1,4 @@
-﻿
-using PowerPosition.Models;
+﻿using PowerPosition.Models;
 
 namespace PowerPosition.Services
 {

@@ -1,8 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-
-namespace PowerPosition.Handlers
+﻿namespace PowerPosition.Handlers
 {
     public interface IGeneratePowerPositionHandler
     {

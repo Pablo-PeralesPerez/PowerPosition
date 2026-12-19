@@ -1,8 +1,6 @@
-using Axpo;
 using Microsoft.Extensions.Options;
 using PowerPosition.Config;
 using PowerPosition.Handlers;
-using PowerPosition.Services;
 
 namespace PowerPosition;
 

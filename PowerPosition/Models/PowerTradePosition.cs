@@ -1,5 +1,4 @@
-﻿
-namespace PowerPosition.Models
+﻿namespace PowerPosition.Models
 {
     public sealed record PowerTradePosition
     {

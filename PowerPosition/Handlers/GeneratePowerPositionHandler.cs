@@ -1,8 +1,5 @@
 ﻿using PowerPosition.Models;
 using PowerPosition.Services;
-using System;
-using System.Collections.Generic;
-using System.Text;
 
 namespace PowerPosition.Handlers
 {
