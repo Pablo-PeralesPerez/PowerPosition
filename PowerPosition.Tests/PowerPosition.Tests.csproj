@@ -21,5 +21,10 @@
   <ItemGroup>
     <ProjectReference Include="..\PowerPosition\PowerPosition.csproj" />
   </ItemGroup>
-
+	<ItemGroup>
+		<Reference Include="PowerService">
+			<HintPath>..\PowerPosition\Dependencies\PowerService.dll</HintPath>
+			<Private>true</Private>
+		</Reference>
+	</ItemGroup>
 </Project>

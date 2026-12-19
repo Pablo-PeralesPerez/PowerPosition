@@ -9,6 +9,7 @@ builder.Services.AddSingleton<IPowerService, PowerService>();
 
 //Application Services
 builder.Services.AddSingleton<IPowerTradeService, PowerTradeService>();
+builder.Services.AddSingleton<IPowerPositionAggregator, PowerPositionAggregator>();
 
 
 builder.Services.AddHostedService<Worker>();
