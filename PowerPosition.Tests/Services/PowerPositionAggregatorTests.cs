@@ -10,6 +10,13 @@ namespace PowerPosition.Tests.Services
     {
         private readonly ILogger<PowerPositionAggregator> _logger;
 
+        public PowerPositionAggregatorTests()
+        {
+            _logger = LoggerFactory
+                .Create(builder => { })
+                .CreateLogger<PowerPositionAggregator>();
+        }
+
         private static PowerTrade CreateTrade(DateTime date, params double[] volumes)
         {
             var trade = PowerTrade.Create(date, volumes.Length);
